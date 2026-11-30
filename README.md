@@ -8,8 +8,8 @@
 
 | 항목 | URL |
 |---|---|
-| 배포 URL | _(배포 후 기입)_ |
-| GitHub 저장소 | _(저장소 URL 기입)_ |
+| 배포 URL | https://club-manager-soyeon.streamlit.app |
+| GitHub 저장소 | https://github.com/soyeon339/club-app |
 
 ---
 
